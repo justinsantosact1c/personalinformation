@@ -1,0 +1,110 @@
+body {
+    font-family: Georgia, serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    color: #2d2d2d;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.header {
+    background: linear-gradient(90deg, #2c3e50, #34495e);
+    color: #ffffff;
+    padding: 25px 30px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    border-bottom: 3px solid #1b2631;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.header p {
+    margin: 5px 0 0 0;
+    opacity: 0.9;
+    font-style: italic;
+}
+
+.main-content {
+    background-color: #ffffff;
+    padding: 30px;
+    margin: 25px auto;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 10px;
+    border: 2px solid #bdc3c7;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.15);
+}
+
+.main-content h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-size: 20px;
+    border-left: 4px solid #34495e;
+    padding-left: 12px;
+    background-color: #ecf0f1;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+.page-nav {
+    background-color: #f8f9fa;
+    padding: 25px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 10px;
+    border: 2px solid #34495e;
+    box-shadow: 2px 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.page-nav h3 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 18px;
+    background-color: #ecf0f1;
+    padding: 12px 20px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.nav-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.nav-item {
+    background-color: #ffffff;
+    padding: 12px 15px;
+    border-radius: 6px;
+    border: 1px solid #dee2e6;
+    text-align: center;
+}
+
+.nav-item a {
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.nav-item a:hover {
+    color: #34495e;
+}
+
+.footer {
+    background: linear-gradient(90deg, #34495e, #2c3e50);
+    padding: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #ecf0f1;
+    border-top: 3px solid #1b2631;
+}
